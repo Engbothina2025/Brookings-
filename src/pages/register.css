@@ -1,0 +1,45 @@
+.contaner_register{
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+.form_style{
+   display: grid;
+   gap: 1rem;
+   justify-items: center;
+   width: 300px;
+   background-color: #f7f4f7;
+   padding: 40px;
+   border: none;
+   border-radius: 10px;
+   margin: 0 auto;
+
+}
+
+.form_style input
+{ 
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+
+.form_style button {
+    padding: 0.7rem 1.5rem;
+    background-color: #cc89c0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+.form_style button:hover{
+    background-color:#b076a9;
+  }
+
+
+  

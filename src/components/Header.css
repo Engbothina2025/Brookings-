@@ -1,0 +1,61 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px ;
+    background-color: #fcf9fc; /* لون هادئ */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+  }
+  .no_{
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+
+  }
+  
+.logo {
+    display: flex;
+    align-items: center;
+  
+  }
+  
+.logo img {
+    height: 20px;
+    width: auto;
+    margin-right: 10px;
+  }
+  
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #d81b60; /* وردي غامق */
+    font-family: 'Segoe UI', sans-serif;
+    
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    color: #d81b60;
+  }
+  
+    

@@ -1,0 +1,74 @@
+
+.book-contaner{
+    text-align: center;
+   
+}
+
+.form-style{
+    display: grid;
+    gap: 1rem;
+    justify-items: center;
+    background-color:  #f7f4f7;
+    padding: 40px;
+    max-width: 300px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.form-style input
+{  width: 100%;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-style select{
+    width: 70%;
+    padding: 0.2rem ;
+    border-radius: 8px;
+    border: none;
+    height: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-style textarea{
+    width: 100%;
+    padding: 1rem 1rem;
+    border-radius: 8px;
+    border: none;;
+    font-size: 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-style button {
+    padding: 0.7rem 1.5rem;
+    background-color: #cc89c0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .form-style button:hover{
+    background-color:#b076a9;
+  }
+
+@media (max-width: 768px){
+    .form-style{
+        max-width: 250px;
+        
+    }
+
+    
+}
+@media (max-width: 480px){
+    .form-style{
+        max-width: 150px;
+        height: 320px;
+    }
+   
+}
+

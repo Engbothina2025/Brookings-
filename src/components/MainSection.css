@@ -1,0 +1,51 @@
+.text-container {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 20%;
+  
+  }
+  
+  .salon-description {
+    font-size: 17px;
+    color: #4a4a4a;
+    line-height: 1.8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    
+    
+  }
+  
+  .image-container {
+    flex: 1 1 px; /* خففنا عرض الصورة */
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .salon-image {
+    width: 150px; /* صورة أصغر */
+    
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  @media (max-width: 768px){
+    .salon-description{
+      font-size: 10px;
+    }
+    .salon-image{
+      width: 100px;
+    }
+
+  }
+
+  @media (max-width: 480px){
+    .salon-description{
+      font-size: 10px;
+    }
+    .salon-image{
+      width: 70px;
+    }
+
+  }
